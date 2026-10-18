@@ -59,7 +59,7 @@
 #   still marks the task as failed and the FAIL mail goes out.
 #
 # IMPORTANT: Submit from the project root directory:
-#   cd /home/yibei/char-tracker
+#   cd <path-to-char-tracker>
 #   sbatch scripts/run_pipeline_04c_to_05.sh
 
 # Load cuDNN module for onnxruntime-gpu (required for libcudnn.so.9)

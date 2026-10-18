@@ -34,7 +34,7 @@
 #   sbatch --array=6 scripts/run_pipeline_annotation_episodes.sh
 #
 # IMPORTANT: Submit from the project root directory:
-#   cd /home/yibei/char-tracker
+#   cd <path-to-char-tracker>
 #   sbatch scripts/run_pipeline_annotation_episodes.sh
 
 # ============================================================================
